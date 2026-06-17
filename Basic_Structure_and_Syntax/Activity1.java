@@ -1,5 +1,6 @@
 package Basic_Structure_and_Syntax;
 
-public class Another {
-    
+public class Activity1 {
+ 
+
 }
